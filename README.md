@@ -60,15 +60,15 @@
 <p>
 <a href="https://c0sm0cats.github.io/naorush/"><img src="https://raw.githubusercontent.com/C0sm0cats/naorush/main/docs/title.jpg" alt="NAO Rush title screen" width="47%" align="left"></a>
 <a href="https://github.com/C0sm0cats/naorush"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/naorush-dark.svg?v=b92c035b"><img src="assets/headers/naorush-light.svg?v=a642fe4f" alt="NAO Rush" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/naorush/commits"><img src="assets/badges/naorush-updated.svg?v=463c51dc" alt="Last update"></a><br><br>A <strong>2D browser platformer</strong> set in Inetum's offices, Rick Dangerous / Prince of Persia style: cross five stages, convince the directors, get the raise envelope signed. No engine dependency, PC/tablet/mobile.<br><br><code>JavaScript</code> · <code>WebGL2</code><br><br><a href="https://c0sm0cats.github.io/naorush/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/play-now-dark.svg?v=136c5cba"><img src="assets/buttons/play-now-light.svg?v=1dfbbe10" alt="Play now" width="125"></picture></a>
+<a href="https://github.com/C0sm0cats/naorush/commits"><img src="assets/badges/naorush-updated.svg?v=a72d1e65" alt="Last update"></a><br><br>A <strong>2D browser platformer</strong> set in Inetum's offices, Rick Dangerous / Prince of Persia style: cross five stages, convince the directors, get the raise envelope signed. No engine dependency, PC/tablet/mobile.<br><br><code>JavaScript</code> · <code>WebGL2</code><br><br><a href="https://c0sm0cats.github.io/naorush/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/play-now-dark.svg?v=136c5cba"><img src="assets/buttons/play-now-light.svg?v=1dfbbe10" alt="Play now" width="125"></picture></a>
 </p>
 <br clear="all">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/activity-dark.svg?v=b9e747d2"><img src="assets/sections/activity-light.svg?v=ba0b3f87" alt="Activity" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=22b6d0bb"><img src="assets/live/activity-light.svg?v=f4779f29" alt="Latest commits and releases across my projects" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=c539ebdd"><img src="assets/live/activity-light.svg?v=ba93a28b" alt="Latest commits and releases across my projects" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=b92d1924"><img src="assets/live/contrib-light.svg?v=3bff639d" alt="Contribution calendar for the last year" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=57489bbf"><img src="assets/live/contrib-light.svg?v=6c7c808f" alt="Contribution calendar for the last year" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/stack-dark.svg?v=798109b1"><img src="assets/sections/stack-light.svg?v=ea31dd8c" alt="Stack" width="100%"></picture>
 
