@@ -6,11 +6,11 @@ out = sys.argv[1]
 FONT = "ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Menlo,Consolas,'DejaVu Sans Mono',monospace"
 TH = {
  "dark": dict(bg0="#0b1120", bg1="#111a2e", frame="#26324a", text="#e6edf7", muted="#8b98ad",
-              acc=dict(cyan="#22d3ee", violet="#a78bfa", magenta="#e879f9", green="#34d399", blue="#60a5fa"),
-              acc2=dict(cyan="#a78bfa", violet="#60a5fa", magenta="#a78bfa", green="#22d3ee", blue="#22d3ee")),
+              acc=dict(cyan="#22d3ee", violet="#a78bfa", magenta="#e879f9", green="#34d399", blue="#60a5fa", red="#f87171"),
+              acc2=dict(cyan="#a78bfa", violet="#60a5fa", magenta="#a78bfa", green="#22d3ee", blue="#22d3ee", red="#34d399")),
  "light": dict(bg0="#f7f9fc", bg1="#eef2f9", frame="#c9d2e0", text="#0f172a", muted="#526077",
-               acc=dict(cyan="#0e7490", violet="#6d28d9", magenta="#a21caf", green="#047857", blue="#1d4ed8"),
-               acc2=dict(cyan="#6d28d9", violet="#1d4ed8", magenta="#6d28d9", green="#0e7490", blue="#0e7490")),
+               acc=dict(cyan="#0e7490", violet="#6d28d9", magenta="#a21caf", green="#047857", blue="#1d4ed8", red="#b91c1c"),
+               acc2=dict(cyan="#6d28d9", violet="#1d4ed8", magenta="#6d28d9", green="#0e7490", blue="#0e7490", red="#047857")),
 }
 # icons drawn in a 40x40 box at (24,20)
 def icon(kind, a, b):
@@ -31,6 +31,8 @@ def icon(kind, a, b):
         return rays + f'<circle cx="20" cy="20" r="4.5" fill="{a}"/>'
     if kind == "pad":
         return f'<rect x="0" y="8" width="40" height="24" rx="12" {s}/><path d="M10 16 v8 M6 20 h8" {S(b)}/><circle cx="28" cy="17" r="2.2" fill="{a}"/><circle cx="32" cy="23" r="2.2" fill="{b}"/>'
+    if kind == "sketch":
+        return f'<rect x="0" y="2" width="40" height="36" rx="4" {s}/><path d="M8 12 l9 9 m0 -9 l-9 9" {s}/><path d="M22 26 l5 5 9 -11" {S(b)}/>'
 
 P = [
  ("snaptess", "SnapTess", "GNOME 50–51 · Wayland tiling", "cyan", "tiles-gnome"),
@@ -39,6 +41,7 @@ P = [
  ("gdrive", "GDRIVE", "Google Drive sync TUI", "violet", "folder"),
  ("lethe", "lethe", "AI coding session picker", "blue", "term"),
  ("the-source", "The Source", "a vision of consciousness · FR / EN", "magenta", "burst"),
+ ("redgreen", "redgreen", "small lessons, drawn as code", "red", "sketch"),
  ("naorush", "NAO Rush", "browser platformer", "green", "pad"),
 ]
 

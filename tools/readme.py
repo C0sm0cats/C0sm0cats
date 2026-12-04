@@ -11,7 +11,7 @@ def v(path):
     """Content hash query so browsers refetch a changed asset."""
     return path + "?v=" + hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
 
-COL = dict(cyan="0e7490", violet="6d28d9", magenta="a21caf", green="047857", blue="1d4ed8")
+COL = dict(cyan="0e7490", violet="6d28d9", magenta="a21caf", green="047857", blue="1d4ed8", red="b91c1c")
 
 def badges(repo, color, release=True):
     c = COL[color]; b = []
@@ -41,7 +41,7 @@ def pic(base, alt, width=None):
             f'<img src="{v(f'{base}-light.svg')}" alt="{alt}"{w}></picture>')
 
 SECTIONS = {"Window management": "window", "Terminal tools for Google Workspace": "workspace", "AI coding agents": "ai",
-            "Writing": "writing", "Game": "game", "Activity": "activity", "Stack": "stack"}
+            "Writing": "writing", "Illustration": "illustration", "Game": "game", "Activity": "activity", "Stack": "stack"}
 
 def heading(section):
     return f'{pic("assets/sections/" + SECTIONS[section], section, "100%")}\n\n'
@@ -89,6 +89,9 @@ P = {
  "source": dict(repo="the-source", name="The Source", icon="📖", color="magenta", release=False, img="assets/hero.svg", alt="The Source: a burst of coloured light strands radiating from a single origin", href="https://c0sm0cats.github.io/the-source/en/",
    desc="A bilingual (FR/EN) vision of <strong>consciousness, infinity and return</strong>, told one idea at a time, each with an interactive generative figure. Also as two illustrated books.",
    tags=("Generative art", "FR / EN"), cta=button("https://c0sm0cats.github.io/the-source/en/", "read-online", "Read online", 149) + " " + button("https://c0sm0cats.github.io/the-source/", "lire-en-francais", "Lire en français", 187)),
+ "red": dict(repo="redgreen", name="redgreen", icon="🎨", color="red", release=False, img="images/grid.png", alt="The ten latest redgreen illustrations", href="https://c0sm0cats.github.io/redgreen/",
+   desc="<strong>Small lessons, drawn as code.</strong> Minimal two-colour illustrations, red for the trap, green for what works, about work, craft, money, health and teams. Each one is a short Python file.",
+   tags=("Python", "SVG", "Generative art"), cta=button("https://c0sm0cats.github.io/redgreen/", "view-gallery", "View gallery", 156)),
  "nao": dict(repo="naorush", name="NAO Rush", icon="🎮", color="green", release=False, img="docs/title.jpg", alt="NAO Rush title screen", href="https://c0sm0cats.github.io/naorush/",
    desc="A <strong>2D browser platformer</strong> set in Inetum's offices, Rick Dangerous / Prince of Persia style: cross five stages, convince the directors, get the raise envelope signed. No engine dependency, PC/tablet/mobile.",
    tags=("JavaScript", "WebGL2"), cta=button("https://c0sm0cats.github.io/naorush/", "play-now", "Play now", 125)),
@@ -105,7 +108,8 @@ out = f'''<a href="{GH}">
 {pair("Terminal tools for Google Workspace", P["gmail"], P["gdrive"])}
 {solo("AI coding agents", P["lethe"], image_left=True)}
 {solo("Writing", P["source"], image_left=False)}
-{solo("Game", P["nao"], image_left=True)}
+{solo("Illustration", P["red"], image_left=True)}
+{solo("Game", P["nao"], image_left=False)}
 {heading("Activity")}{pic("assets/live/activity", "Latest commits and releases across my projects", "100%")}
 
 {pic("assets/live/contrib", "Contribution calendar for the last year", "100%")}

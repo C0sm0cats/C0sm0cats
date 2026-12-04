@@ -6,13 +6,13 @@ root = sys.argv[1]
 FONT = "ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Menlo,Consolas,'DejaVu Sans Mono',monospace"
 TH = {
  "dark": dict(text="#e6edf7", muted="#8b98ad", bg0="#0b1120", bg1="#111a2e", frame="#26324a",
-              acc=dict(cyan="#22d3ee", violet="#a78bfa", magenta="#e879f9", green="#34d399", blue="#60a5fa")),
+              acc=dict(cyan="#22d3ee", violet="#a78bfa", magenta="#e879f9", green="#34d399", blue="#60a5fa", red="#f87171")),
  "light": dict(text="#0f172a", muted="#526077", bg0="#f7f9fc", bg1="#eef2f9", frame="#c9d2e0",
-               acc=dict(cyan="#0e7490", violet="#6d28d9", magenta="#a21caf", green="#047857", blue="#1d4ed8")),
+               acc=dict(cyan="#0e7490", violet="#6d28d9", magenta="#a21caf", green="#047857", blue="#1d4ed8", red="#b91c1c")),
 }
-NEXT = dict(cyan="violet", violet="blue", magenta="violet", green="cyan", blue="cyan")
+NEXT = dict(cyan="violet", violet="blue", magenta="violet", green="cyan", blue="cyan", red="green")
 SECTIONS = [("window", "Window management", "cyan"), ("workspace", "Terminal tools for Google Workspace", "violet"),
-            ("ai", "AI coding agents", "blue"), ("writing", "Writing", "magenta"), ("game", "Game", "green"),
+            ("ai", "AI coding agents", "blue"), ("writing", "Writing", "magenta"), ("illustration", "Illustration", "red"), ("game", "Game", "green"),
             ("activity", "Activity", "cyan"), ("stack", "Stack", "violet")]
 
 def fit(text, fs, room):
@@ -43,9 +43,11 @@ def icon(kind, c):
         return f'<polygon points="4,1 21,10 4,19" fill="{c}"/>'
     if kind == "globe":
         return f'<circle cx="11" cy="10" r="9" fill="none" stroke="{c}" stroke-width="2"/><ellipse cx="11" cy="10" rx="4" ry="9" fill="none" stroke="{c}" stroke-width="1.6"/><path d="M2 10 h18" stroke="{c}" stroke-width="1.6"/>'
+    if kind == "grid":
+        return f'<rect x="1" y="1" width="9" height="8" rx="2" fill="none" stroke="{c}" stroke-width="2"/><rect x="13" y="1" width="9" height="8" rx="2" fill="none" stroke="{c}" stroke-width="2"/><rect x="1" y="12" width="9" height="8" rx="2" fill="none" stroke="{c}" stroke-width="2"/><rect x="13" y="12" width="9" height="8" rx="2" fill="{c}" fill-opacity=".35" stroke="{c}" stroke-width="2"/>'
 
 BUTTONS = [("read-online", "Read online", "magenta", "book", True), ("lire-en-francais", "Lire en français", "magenta", "globe", False),
-           ("play-now", "Play now", "green", "play", True)]
+           ("play-now", "Play now", "green", "play", True), ("view-gallery", "View gallery", "red", "grid", True)]
 
 def button(th, label, col, kind, primary, uid):
     a = th["acc"][col]
