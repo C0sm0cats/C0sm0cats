@@ -10,14 +10,14 @@
 <p>
 <a href="https://github.com/C0sm0cats/SnapTess"><img src="https://raw.githubusercontent.com/C0sm0cats/SnapTess/main/docs/snaptess-overview-blurred.png" alt="SnapTess tiling windows on GNOME" width="47%" align="left"></a>
 <a href="https://github.com/C0sm0cats/SnapTess"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/snaptess-dark.svg?v=511d52dd"><img src="assets/headers/snaptess-light.svg?v=6ad50b8d" alt="SnapTess" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/SnapTess/releases/latest"><img src="assets/badges/SnapTess-release.svg?v=5521dba7" alt="Latest release"></a> <a href="https://github.com/C0sm0cats/SnapTess/commits"><img src="assets/badges/SnapTess-updated.svg?v=94cd7634" alt="Last update"></a><br><br>Automatic window tiling for <strong>GNOME 50–51 on Wayland</strong>. Grid &amp; split layouts, drag-to-snap, Layout Studio, linked tile resize, keyboard-driven focus and independent spaces per monitor.<br><br><code>GNOME Shell extension</code> · <code>GJS</code> · <code>Wayland</code>
+<a href="https://github.com/C0sm0cats/SnapTess/releases/latest"><img src="assets/badges/SnapTess-release.svg?v=5521dba7" alt="Latest release"></a> <a href="https://github.com/C0sm0cats/SnapTess/commits"><img src="assets/badges/SnapTess-updated.svg?v=007f9379" alt="Last update"></a><br><br>Automatic window tiling for <strong>GNOME 50–51 on Wayland</strong>. Grid &amp; split layouts, drag-to-snap, Layout Studio, linked tile resize, keyboard-driven focus and independent spaces per monitor.<br><br><code>GNOME Shell extension</code> · <code>GJS</code> · <code>Wayland</code>
 </p>
 <br clear="all">
 
 <p>
 <a href="https://github.com/C0sm0cats/SmartGrid"><img src="https://raw.githubusercontent.com/C0sm0cats/SmartGrid/main/docs/smartgrid-overview.png" alt="SmartGrid tiling windows on Windows 11" width="47%" align="right"></a>
 <a href="https://github.com/C0sm0cats/SmartGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/smartgrid-dark.svg?v=4c033e9f"><img src="assets/headers/smartgrid-light.svg?v=3682747c" alt="SmartGrid" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/SmartGrid/releases/latest"><img src="assets/badges/SmartGrid-release.svg?v=2f0a8874" alt="Latest release"></a> <a href="https://github.com/C0sm0cats/SmartGrid/commits"><img src="assets/badges/SmartGrid-updated.svg?v=94cd7634" alt="Last update"></a><br><br>Automatic tiling window manager for <strong>Windows 10/11</strong> — a FancyZones alternative. Layout studio, custom grids, snap &amp; swap, virtual desktops, global hotkeys.<br><br><code>Python</code> · <code>Qt</code> · <code>Win32</code>
+<a href="https://github.com/C0sm0cats/SmartGrid/releases/latest"><img src="assets/badges/SmartGrid-release.svg?v=2f0a8874" alt="Latest release"></a> <a href="https://github.com/C0sm0cats/SmartGrid/commits"><img src="assets/badges/SmartGrid-updated.svg?v=007f9379" alt="Last update"></a><br><br>Automatic tiling window manager for <strong>Windows 10/11</strong> — a FancyZones alternative. Layout studio, custom grids, snap &amp; swap, virtual desktops, global hotkeys.<br><br><code>Python</code> · <code>Qt</code> · <code>Win32</code>
 </p>
 <br clear="all">
 
@@ -51,7 +51,7 @@
 <p>
 <a href="https://c0sm0cats.github.io/the-source/en/"><img src="https://raw.githubusercontent.com/C0sm0cats/the-source/main/assets/hero.svg" alt="The Source: a burst of coloured light strands radiating from a single origin" width="47%" align="right"></a>
 <a href="https://github.com/C0sm0cats/the-source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/the-source-dark.svg?v=b2ab760c"><img src="assets/headers/the-source-light.svg?v=7372be2f" alt="The Source" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/the-source/commits"><img src="assets/badges/the-source-updated.svg?v=a0c74b43" alt="Last update"></a><br><br>A bilingual (FR/EN) vision of <strong>consciousness, infinity and return</strong>, told one idea at a time, each with an interactive generative figure. Also as two illustrated books.<br><br><code>Generative art</code> · <code>FR / EN</code><br><br><a href="https://c0sm0cats.github.io/the-source/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/read-online-dark.svg?v=2a01b610"><img src="assets/buttons/read-online-light.svg?v=b5b53a98" alt="Read online" width="149"></picture></a> <a href="https://c0sm0cats.github.io/the-source/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/lire-en-francais-dark.svg?v=2833c8c0"><img src="assets/buttons/lire-en-francais-light.svg?v=95dbb5c8" alt="Lire en français" width="187"></picture></a>
+<a href="https://github.com/C0sm0cats/the-source/commits"><img src="assets/badges/the-source-updated.svg?v=483cf59f" alt="Last update"></a><br><br>A bilingual (FR/EN) vision of <strong>consciousness, infinity and return</strong>, told one idea at a time, each with an interactive generative figure. Also as two illustrated books.<br><br><code>Generative art</code> · <code>FR / EN</code><br><br><a href="https://c0sm0cats.github.io/the-source/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/read-online-dark.svg?v=2a01b610"><img src="assets/buttons/read-online-light.svg?v=b5b53a98" alt="Read online" width="149"></picture></a> <a href="https://c0sm0cats.github.io/the-source/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/lire-en-francais-dark.svg?v=2833c8c0"><img src="assets/buttons/lire-en-francais-light.svg?v=95dbb5c8" alt="Lire en français" width="187"></picture></a>
 </p>
 <br clear="all">
 
@@ -60,15 +60,15 @@
 <p>
 <a href="https://c0sm0cats.github.io/naorush/"><img src="https://raw.githubusercontent.com/C0sm0cats/naorush/main/docs/title.jpg" alt="NAO Rush title screen" width="47%" align="left"></a>
 <a href="https://github.com/C0sm0cats/naorush"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/naorush-dark.svg?v=b92c035b"><img src="assets/headers/naorush-light.svg?v=a642fe4f" alt="NAO Rush" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/naorush/commits"><img src="assets/badges/naorush-updated.svg?v=a72d1e65" alt="Last update"></a><br><br>A <strong>2D browser platformer</strong> set in Inetum's offices, Rick Dangerous / Prince of Persia style: cross five stages, convince the directors, get the raise envelope signed. No engine dependency, PC/tablet/mobile.<br><br><code>JavaScript</code> · <code>WebGL2</code><br><br><a href="https://c0sm0cats.github.io/naorush/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/play-now-dark.svg?v=136c5cba"><img src="assets/buttons/play-now-light.svg?v=1dfbbe10" alt="Play now" width="125"></picture></a>
+<a href="https://github.com/C0sm0cats/naorush/commits"><img src="assets/badges/naorush-updated.svg?v=cd57dd48" alt="Last update"></a><br><br>A <strong>2D browser platformer</strong> set in Inetum's offices, Rick Dangerous / Prince of Persia style: cross five stages, convince the directors, get the raise envelope signed. No engine dependency, PC/tablet/mobile.<br><br><code>JavaScript</code> · <code>WebGL2</code><br><br><a href="https://c0sm0cats.github.io/naorush/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/play-now-dark.svg?v=136c5cba"><img src="assets/buttons/play-now-light.svg?v=1dfbbe10" alt="Play now" width="125"></picture></a>
 </p>
 <br clear="all">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/activity-dark.svg?v=b9e747d2"><img src="assets/sections/activity-light.svg?v=ba0b3f87" alt="Activity" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=62b0609a"><img src="assets/live/activity-light.svg?v=7e7d570e" alt="Latest commits and releases across my projects" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=ac93762e"><img src="assets/live/activity-light.svg?v=cf46cb0a" alt="Latest commits and releases across my projects" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=85fa661b"><img src="assets/live/contrib-light.svg?v=e6cb91e5" alt="Contribution calendar for the last year" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=69fe3333"><img src="assets/live/contrib-light.svg?v=503e9907" alt="Contribution calendar for the last year" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/stack-dark.svg?v=798109b1"><img src="assets/sections/stack-light.svg?v=ea31dd8c" alt="Stack" width="100%"></picture>
 
