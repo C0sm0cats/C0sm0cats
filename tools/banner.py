@@ -17,6 +17,7 @@ PHRASES = [
   "terminal tools for Gmail & Google Drive",
   "a session picker for AI coding agents",
   "generative art & a browser platformer",
+  "small lessons, drawn as code",
 ]
 CW, FS, TX, TY = 12.6, 21, 64, 214   # char width (textLength forced), font size, x, baseline
 PROMPT = "$ "
