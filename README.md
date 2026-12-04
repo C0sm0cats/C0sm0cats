@@ -60,7 +60,7 @@
 <p>
 <a href="https://c0sm0cats.github.io/redgreen/"><img src="https://raw.githubusercontent.com/C0sm0cats/redgreen/main/images/grid.png" alt="The ten latest redgreen illustrations" width="47%" align="left"></a>
 <a href="https://github.com/C0sm0cats/redgreen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/redgreen-dark.svg?v=50e612f4"><img src="assets/headers/redgreen-light.svg?v=44c195a8" alt="redgreen" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/redgreen/commits"><img src="assets/badges/redgreen-updated.svg?v=7e948f17" alt="Last update"></a><br><br><strong>Small lessons, drawn as code.</strong> Minimal two-colour illustrations, red for the trap, green for what works, about work, craft, money, health and teams. Each one is a short Python file.<br><br><code>Python</code> · <code>SVG</code> · <code>Generative art</code><br><br><a href="https://c0sm0cats.github.io/redgreen/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/view-gallery-dark.svg?v=07934493"><img src="assets/buttons/view-gallery-light.svg?v=109d15c1" alt="View gallery" width="156"></picture></a>
+<a href="https://github.com/C0sm0cats/redgreen/commits"><img src="assets/badges/redgreen-updated.svg?v=133db896" alt="Last update"></a><br><br><strong>Small lessons, drawn as code.</strong> Minimal two-colour illustrations, red for the trap, green for what works, about work, craft, money, health and teams. Each one is a short Python file.<br><br><code>Python</code> · <code>SVG</code> · <code>Generative art</code><br><br><a href="https://c0sm0cats.github.io/redgreen/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/view-gallery-dark.svg?v=2cca7d6c"><img src="assets/buttons/view-gallery-light.svg?v=80ef19c0" alt="View gallery" width="156"></picture></a>
 </p>
 <br clear="all">
 
@@ -75,9 +75,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/activity-dark.svg?v=b9e747d2"><img src="assets/sections/activity-light.svg?v=ba0b3f87" alt="Activity" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=1b273338"><img src="assets/live/activity-light.svg?v=4722c116" alt="Latest commits and releases across my projects" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=cdff7485"><img src="assets/live/activity-light.svg?v=56e2e8b4" alt="Latest commits and releases across my projects" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=f5c699f4"><img src="assets/live/contrib-light.svg?v=293675a3" alt="Contribution calendar for the last year" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=325028e3"><img src="assets/live/contrib-light.svg?v=8e775691" alt="Contribution calendar for the last year" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/stack-dark.svg?v=798109b1"><img src="assets/sections/stack-light.svg?v=ea31dd8c" alt="Stack" width="100%"></picture>
 

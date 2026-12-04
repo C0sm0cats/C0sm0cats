@@ -5,9 +5,9 @@
     <clipPath id="cpviewl"><rect x="1" y="1" width="206" height="44" rx="22"/></clipPath>
   </defs>
   <rect x="1" y="1" width="206" height="44" rx="22" fill="url(#bgviewl)"/>
-  <rect x="1" y="1" width="206" height="44" rx="22" fill="#b91c1c" fill-opacity=".16"/>
+  <rect x="1" y="1" width="206" height="44" rx="22" fill="#b45309" fill-opacity=".16"/>
   <g clip-path="url(#cpviewl)"><rect x="-80" y="0" width="60" height="46" fill="url(#shviewl)" transform="skewX(-20)"><animate attributeName="x" values="-80;-80;248" keyTimes="0;.6;1" dur="4s" repeatCount="indefinite"/></rect></g>
-  <rect x="1" y="1" width="206" height="44" rx="22" fill="none" stroke="#b91c1c" stroke-width="2" stroke-opacity="1"/>
-  <g transform="translate(22 13)"><rect x="1" y="1" width="9" height="8" rx="2" fill="none" stroke="#b91c1c" stroke-width="2"/><rect x="13" y="1" width="9" height="8" rx="2" fill="none" stroke="#b91c1c" stroke-width="2"/><rect x="1" y="12" width="9" height="8" rx="2" fill="none" stroke="#b91c1c" stroke-width="2"/><rect x="13" y="12" width="9" height="8" rx="2" fill="#b91c1c" fill-opacity=".35" stroke="#b91c1c" stroke-width="2"/></g>
-  <text x="56" y="29" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="800" fill="#b91c1c">View gallery</text>
+  <rect x="1" y="1" width="206" height="44" rx="22" fill="none" stroke="#b45309" stroke-width="2" stroke-opacity="1"/>
+  <g transform="translate(22 13)"><rect x="1" y="1" width="9" height="8" rx="2" fill="none" stroke="#b45309" stroke-width="2"/><rect x="13" y="1" width="9" height="8" rx="2" fill="none" stroke="#b45309" stroke-width="2"/><rect x="1" y="12" width="9" height="8" rx="2" fill="none" stroke="#b45309" stroke-width="2"/><rect x="13" y="12" width="9" height="8" rx="2" fill="#b45309" fill-opacity=".35" stroke="#b45309" stroke-width="2"/></g>
+  <text x="56" y="29" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="800" fill="#b45309">View gallery</text>
 </svg>

@@ -11,7 +11,7 @@ def v(path):
     """Content hash query so browsers refetch a changed asset."""
     return path + "?v=" + hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
 
-COL = dict(cyan="0e7490", violet="6d28d9", magenta="a21caf", green="047857", blue="1d4ed8", red="b91c1c")
+COL = dict(cyan="0e7490", violet="6d28d9", magenta="a21caf", green="047857", blue="1d4ed8", red="b91c1c", amber="b45309")
 
 def badges(repo, color, release=True):
     c = COL[color]; b = []
@@ -89,7 +89,7 @@ P = {
  "source": dict(repo="the-source", name="The Source", icon="📖", color="magenta", release=False, img="assets/hero.svg", alt="The Source: a burst of coloured light strands radiating from a single origin", href="https://c0sm0cats.github.io/the-source/en/",
    desc="A bilingual (FR/EN) vision of <strong>consciousness, infinity and return</strong>, told one idea at a time, each with an interactive generative figure. Also as two illustrated books.",
    tags=("Generative art", "FR / EN"), cta=button("https://c0sm0cats.github.io/the-source/en/", "read-online", "Read online", 149) + " " + button("https://c0sm0cats.github.io/the-source/", "lire-en-francais", "Lire en français", 187)),
- "red": dict(repo="redgreen", name="redgreen", icon="🎨", color="red", release=False, img="images/grid.png", alt="The ten latest redgreen illustrations", href="https://c0sm0cats.github.io/redgreen/",
+ "red": dict(repo="redgreen", name="redgreen", icon="🎨", color="amber", release=False, img="images/grid.png", alt="The ten latest redgreen illustrations", href="https://c0sm0cats.github.io/redgreen/",
    desc="<strong>Small lessons, drawn as code.</strong> Minimal two-colour illustrations, red for the trap, green for what works, about work, craft, money, health and teams. Each one is a short Python file.",
    tags=("Python", "SVG", "Generative art"), cta=button("https://c0sm0cats.github.io/redgreen/", "view-gallery", "View gallery", 156)),
  "nao": dict(repo="naorush", name="NAO Rush", icon="🎮", color="green", release=False, img="docs/title.jpg", alt="NAO Rush title screen", href="https://c0sm0cats.github.io/naorush/",

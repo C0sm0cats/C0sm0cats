@@ -18,10 +18,10 @@ FONT = "ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Menlo,Consolas,
 
 THEMES = {
     "dark": dict(bg0="#070b14", bg1="#0d1424", frame="#26324a", text="#e6edf7", muted="#8b98ad", bar="#0b1120",
-                 acc=["#22d3ee", "#a78bfa", "#e879f9", "#34d399", "#60a5fa", "#f87171"],
+                 acc=["#22d3ee", "#a78bfa", "#e879f9", "#34d399", "#60a5fa", "#fbbf24"],
                  levels=["#141c2e", "#0e4f63", "#0891b2", "#8b5cf6", "#e879f9"]),
     "light": dict(bg0="#f7f9fc", bg1="#eef2f9", frame="#c9d2e0", text="#0f172a", muted="#526077", bar="#e9eef6",
-                  acc=["#0e7490", "#6d28d9", "#a21caf", "#047857", "#1d4ed8", "#b91c1c"],
+                  acc=["#0e7490", "#6d28d9", "#a21caf", "#047857", "#1d4ed8", "#b45309"],
                   levels=["#e3e8f1", "#a5e4f0", "#22b8d6", "#8b5cf6", "#c026d3"]),
 }
 

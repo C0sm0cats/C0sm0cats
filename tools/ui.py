@@ -6,9 +6,9 @@ root = sys.argv[1]
 FONT = "ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Menlo,Consolas,'DejaVu Sans Mono',monospace"
 TH = {
  "dark": dict(text="#e6edf7", muted="#8b98ad", bg0="#0b1120", bg1="#111a2e", frame="#26324a",
-              acc=dict(cyan="#22d3ee", violet="#a78bfa", magenta="#e879f9", green="#34d399", blue="#60a5fa", red="#f87171")),
+              acc=dict(cyan="#22d3ee", violet="#a78bfa", magenta="#e879f9", green="#34d399", blue="#60a5fa", red="#f87171", amber="#fbbf24")),
  "light": dict(text="#0f172a", muted="#526077", bg0="#f7f9fc", bg1="#eef2f9", frame="#c9d2e0",
-               acc=dict(cyan="#0e7490", violet="#6d28d9", magenta="#a21caf", green="#047857", blue="#1d4ed8", red="#b91c1c")),
+               acc=dict(cyan="#0e7490", violet="#6d28d9", magenta="#a21caf", green="#047857", blue="#1d4ed8", red="#b91c1c", amber="#b45309")),
 }
 NEXT = dict(cyan="violet", violet="blue", magenta="violet", green="cyan", blue="cyan", red="green")
 SECTIONS = [("window", "Window management", "cyan"), ("workspace", "Terminal tools for Google Workspace", "violet"),
@@ -47,7 +47,7 @@ def icon(kind, c):
         return f'<rect x="1" y="1" width="9" height="8" rx="2" fill="none" stroke="{c}" stroke-width="2"/><rect x="13" y="1" width="9" height="8" rx="2" fill="none" stroke="{c}" stroke-width="2"/><rect x="1" y="12" width="9" height="8" rx="2" fill="none" stroke="{c}" stroke-width="2"/><rect x="13" y="12" width="9" height="8" rx="2" fill="{c}" fill-opacity=".35" stroke="{c}" stroke-width="2"/>'
 
 BUTTONS = [("read-online", "Read online", "magenta", "book", True), ("lire-en-francais", "Lire en français", "magenta", "globe", False),
-           ("play-now", "Play now", "green", "play", True), ("view-gallery", "View gallery", "red", "grid", True)]
+           ("play-now", "Play now", "green", "play", True), ("view-gallery", "View gallery", "amber", "grid", True)]
 
 def button(th, label, col, kind, primary, uid):
     a = th["acc"][col]
