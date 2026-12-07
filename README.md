@@ -77,7 +77,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=8f27efa4"><img src="assets/live/activity-light.svg?v=59d20f5f" alt="Latest commits and releases across my projects" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=69280d86"><img src="assets/live/contrib-light.svg?v=4f1b3260" alt="Contribution calendar for the last year" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=fb5d8cb4"><img src="assets/live/contrib-light.svg?v=2c0567dc" alt="Contribution calendar for the last year" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/stack-dark.svg?v=798109b1"><img src="assets/sections/stack-light.svg?v=ea31dd8c" alt="Stack" width="100%"></picture>
 
