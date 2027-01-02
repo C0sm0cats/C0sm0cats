@@ -26,7 +26,7 @@
 <p>
 <a href="https://github.com/C0sm0cats/GMAIL"><img src="https://raw.githubusercontent.com/C0sm0cats/GMAIL/main/docs/screenshot.svg" alt="GMAIL terminal UI" width="47%" align="left"></a>
 <a href="https://github.com/C0sm0cats/GMAIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/gmail-dark.svg?v=e063a410"><img src="assets/headers/gmail-light.svg?v=ad4f6a08" alt="GMAIL" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/GMAIL/releases/latest"><img src="assets/badges/GMAIL-release.svg?v=24427422" alt="Latest release"></a> <a href="https://github.com/C0sm0cats/GMAIL/commits"><img src="assets/badges/GMAIL-updated.svg?v=46ea9e09" alt="Last update"></a><br><br><strong>Gmail in your terminal.</strong> Browse and triage Inbox, Sent, Spam and Trash (archive, star, undo), and save emails as PDFs with their attachments.<br><br><code>Python</code> · <code>TUI</code> · <code>Gmail API</code> · <code>Playwright</code>
+<a href="https://github.com/C0sm0cats/GMAIL/releases/latest"><img src="assets/badges/GMAIL-release.svg?v=24427422" alt="Latest release"></a> <a href="https://github.com/C0sm0cats/GMAIL/commits"><img src="assets/badges/GMAIL-updated.svg?v=0a1b81c5" alt="Last update"></a><br><br><strong>Gmail in your terminal.</strong> Browse and triage Inbox, Sent, Spam and Trash (archive, star, undo), and save emails as PDFs with their attachments.<br><br><code>Python</code> · <code>TUI</code> · <code>Gmail API</code> · <code>Playwright</code>
 </p>
 <br clear="all">
 
@@ -60,7 +60,7 @@
 <p>
 <a href="https://c0sm0cats.github.io/redgreen/"><img src="https://raw.githubusercontent.com/C0sm0cats/redgreen/main/images/grid.png" alt="The ten latest redgreen illustrations" width="47%" align="left"></a>
 <a href="https://github.com/C0sm0cats/redgreen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/redgreen-dark.svg?v=50e612f4"><img src="assets/headers/redgreen-light.svg?v=44c195a8" alt="redgreen" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/redgreen/commits"><img src="assets/badges/redgreen-updated.svg?v=8512c713" alt="Last update"></a><br><br><strong>Small lessons, drawn as code.</strong> Minimal two-colour illustrations, red for the trap, green for what works, about work, craft, money, health and teams. Each one is a short Python file.<br><br><code>Python</code> · <code>SVG</code> · <code>Generative art</code><br><br><a href="https://c0sm0cats.github.io/redgreen/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/view-gallery-dark.svg?v=2cca7d6c"><img src="assets/buttons/view-gallery-light.svg?v=80ef19c0" alt="View gallery" width="156"></picture></a>
+<a href="https://github.com/C0sm0cats/redgreen/commits"><img src="assets/badges/redgreen-updated.svg?v=b5ffea19" alt="Last update"></a><br><br><strong>Small lessons, drawn as code.</strong> Minimal two-colour illustrations, red for the trap, green for what works, about work, craft, money, health and teams. Each one is a short Python file.<br><br><code>Python</code> · <code>SVG</code> · <code>Generative art</code><br><br><a href="https://c0sm0cats.github.io/redgreen/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/view-gallery-dark.svg?v=2cca7d6c"><img src="assets/buttons/view-gallery-light.svg?v=80ef19c0" alt="View gallery" width="156"></picture></a>
 </p>
 <br clear="all">
 
@@ -69,15 +69,15 @@
 <p>
 <a href="https://c0sm0cats.github.io/naorush/"><img src="https://raw.githubusercontent.com/C0sm0cats/naorush/main/docs/title.jpg" alt="NAO Rush title screen" width="47%" align="right"></a>
 <a href="https://github.com/C0sm0cats/naorush"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/naorush-dark.svg?v=b92c035b"><img src="assets/headers/naorush-light.svg?v=a642fe4f" alt="NAO Rush" width="46%"></picture></a><br><br>
-<a href="https://github.com/C0sm0cats/naorush/commits"><img src="assets/badges/naorush-updated.svg?v=a90341e3" alt="Last update"></a><br><br>A <strong>2D browser platformer</strong> set in Inetum's offices, Rick Dangerous / Prince of Persia style: cross five stages, convince the directors, get the raise envelope signed. No engine dependency, PC/tablet/mobile.<br><br><code>JavaScript</code> · <code>WebGL2</code><br><br><a href="https://c0sm0cats.github.io/naorush/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/play-now-dark.svg?v=136c5cba"><img src="assets/buttons/play-now-light.svg?v=1dfbbe10" alt="Play now" width="125"></picture></a>
+<a href="https://github.com/C0sm0cats/naorush/commits"><img src="assets/badges/naorush-updated.svg?v=9f9b8f86" alt="Last update"></a><br><br>A <strong>2D browser platformer</strong> set in Inetum's offices, Rick Dangerous / Prince of Persia style: cross five stages, convince the directors, get the raise envelope signed. No engine dependency, PC/tablet/mobile.<br><br><code>JavaScript</code> · <code>WebGL2</code><br><br><a href="https://c0sm0cats.github.io/naorush/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/play-now-dark.svg?v=136c5cba"><img src="assets/buttons/play-now-light.svg?v=1dfbbe10" alt="Play now" width="125"></picture></a>
 </p>
 <br clear="all">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/activity-dark.svg?v=b9e747d2"><img src="assets/sections/activity-light.svg?v=ba0b3f87" alt="Activity" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=5895c546"><img src="assets/live/activity-light.svg?v=1c06a05b" alt="Latest commits and releases across my projects" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/activity-dark.svg?v=922742dd"><img src="assets/live/activity-light.svg?v=656e6cc3" alt="Latest commits and releases across my projects" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=28e673fa"><img src="assets/live/contrib-light.svg?v=404407ef" alt="Contribution calendar for the last year" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/live/contrib-dark.svg?v=8564da40"><img src="assets/live/contrib-light.svg?v=68bb808f" alt="Contribution calendar for the last year" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/stack-dark.svg?v=798109b1"><img src="assets/sections/stack-light.svg?v=ea31dd8c" alt="Stack" width="100%"></picture>
 
